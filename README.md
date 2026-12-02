@@ -1,4 +1,4 @@
-# Stamp: A Quarto Extension for Document Information 
+# Stamp: A Quarto Extension for Document Information <img src="docs/stamp-animated-logo.svg" align ="right" alt="" width ="150"/>
 
 The Stamp extension for Quarto automatically adds detailed document information to your Quarto documents about how it was created. This includes system information, Quarto environment variables, document properties, project properties, session information, and a list of installed extensions.
 

@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 519.6152 600"
+     width="519.6152" height="600" role="img" aria-labelledby="ttl desc">
+<title id="ttl">stamp</title>
+<desc id="desc">A disc parted into four quarters, three blue and the lower right one gold, sits in a thin ring above the word stamp. On a loop the disc is struck. It lifts while the gold drains from the last quarter, then presses in. As the strike lands the gold fills the quarter again from the center and a glint crosses the ring.</desc>
+<style>
+.rim{fill:#17324F} .rim-s{stroke:#17324F} .rim-c{stop-color:#17324F}
+.field{fill:#F7F5F0} .field-s{stroke:#F7F5F0} .field-c{stop-color:#F7F5F0}
+.q{fill:#3E72AA} .q-s{stroke:#3E72AA} .q-c{stop-color:#3E72AA}
+.qa{fill:#E0A73A} .qa-s{stroke:#E0A73A} .qa-c{stop-color:#E0A73A}
+.ringc{fill:#17324F} .ringc-s{stroke:#17324F} .ringc-c{stop-color:#17324F}
+.word{fill:#17324F} .word-s{stroke:#17324F} .word-c{stop-color:#17324F}
+.nofill{fill:none} .nostroke{stroke:none}
+.glint{fill:#F5C861} .glint-s{stroke:#F5C861} .glint-c{stop-color:#F5C861}
+/* The strike: 8 s, play then rest. Frame zero and the last frame are the static mark. */
+#quarters,#qb,#qa,#ring,#glint{transform-box:view-box;animation-duration:8s;animation-timing-function:linear;animation-iteration-count:infinite}
+#quarters{transform-origin:259.81px 214px;animation-name:st-press}
+#ring{transform-origin:259.81px 214px;animation-name:st-ring}
+#qb{animation-name:st-under}
+#qa{transform-origin:264.31px 218.5px;animation-name:st-gold}
+#glint{animation-name:st-glint}
+@keyframes st-press{
+0%{transform:scale(1)}
+12.5%{transform:scale(1);animation-timing-function:cubic-bezier(0.22,0.61,0.36,1)}
+18.75%{transform:scale(1.04)}
+20%{transform:scale(1.04);animation-timing-function:cubic-bezier(0.55,0,1,0.45)}
+21.75%{transform:scale(0.93)}
+23%{transform:scale(0.93);animation-timing-function:cubic-bezier(0.22,0.61,0.36,1)}
+26.75%{transform:scale(1.012);animation-timing-function:cubic-bezier(0.45,0,0.55,1)}
+31.25%{transform:scale(1)}
+100%{transform:scale(1)}
+}
+@keyframes st-ring{
+0%{transform:scale(1)}
+12.5%{transform:scale(1);animation-timing-function:cubic-bezier(0.22,0.61,0.36,1)}
+18.75%{transform:scale(1.025)}
+20%{transform:scale(1.025);animation-timing-function:cubic-bezier(0.55,0,1,0.45)}
+21.75%{transform:scale(0.965)}
+23%{transform:scale(0.965);animation-timing-function:cubic-bezier(0.22,0.61,0.36,1)}
+26.75%{transform:scale(1.006);animation-timing-function:cubic-bezier(0.45,0,0.55,1)}
+31.25%{transform:scale(1)}
+100%{transform:scale(1)}
+}
+@keyframes st-under{
+0%{opacity:0}
+12.5%{opacity:0}
+13%{opacity:1}
+28.75%{opacity:1}
+29.25%{opacity:0}
+100%{opacity:0}
+}
+@keyframes st-gold{
+0%{transform:scale(1);opacity:1}
+13%{transform:scale(1);opacity:1;animation-timing-function:cubic-bezier(0.55,0,1,0.45)}
+17.75%{transform:scale(0.02);opacity:1}
+17.875%{transform:scale(0.02);opacity:0}
+21.6875%{transform:scale(0.02);opacity:0}
+21.75%{transform:scale(0.02);opacity:1;animation-timing-function:cubic-bezier(0.16,1,0.3,1)}
+27.75%{transform:scale(1);opacity:1}
+100%{transform:scale(1);opacity:1}
+}
+@keyframes st-glint{
+0%{transform:translate(0px,0px);opacity:0}
+28.625%{transform:translate(0px,0px);opacity:0}
+28.75%{transform:translate(-96px,-96px);opacity:0}
+30%{transform:translate(-64px,-64px);opacity:1}
+35%{transform:translate(64px,64px);opacity:1}
+36.25%{transform:translate(96px,96px);opacity:0}
+36.375%{transform:translate(0px,0px);opacity:0}
+100%{transform:translate(0px,0px);opacity:0}
+}
+@media (prefers-reduced-motion: reduce){*{animation:none !important}}
+</style>
+<defs>
+  <clipPath id="hexclip"><path d="M259.8076 0 L519.6152 150 L519.6152 450 L259.8076 600 L0 450 L0 150 Z"/></clipPath>
+  <clipPath id="ringclip"><path d="M152.81 214C152.81 154.91 200.72 107 259.81 107C318.9 107 366.81 154.91 366.81 214C366.81 273.09 318.9 321 259.81 321C200.72 321 152.81 273.09 152.81 214ZM158.81 214C158.81 269.78 204.03 315 259.81 315C315.59 315 360.81 269.78 360.81 214C360.81 158.22 315.59 113 259.81 113C204.03 113 158.81 158.22 158.81 214Z"/></clipPath>
+  <linearGradient id="glintgrad"><stop class="glint-c" offset="0" stop-opacity="0"/><stop class="glint-c" offset="0.5"/><stop class="glint-c" offset="1" stop-opacity="0"/></linearGradient>
+
+</defs>
+<g clip-path="url(#hexclip)">
+  <path class="rim" d="M259.8076 0 L519.6152 150 L519.6152 450 L259.8076 600 L0 450 L0 150 Z"/>
+  <path class="field" d="M259.8076 18.4752 L503.6152 159.2376 L503.6152 440.7624 L259.8076 581.5248 L16 440.7624 L16 159.2376 Z"/>
+  <g id="essential">
+<g id="quarters"><path class="q" d="M264.31 209.5 L264.31 126.12 A88 88 0 0 1 347.69 209.5 Z M255.31 218.5 L255.31 301.88 A88 88 0 0 1 171.92 218.5 Z M255.31 209.5 L255.31 126.12 A88 88 0 0 0 171.92 209.5 Z"/><path id="qb" class="q" opacity="0" d="M264.31 218.5 L264.31 301.88 A88 88 0 0 0 347.69 218.5 Z"/><path id="qa" class="qa" d="M264.31 218.5 L264.31 301.88 A88 88 0 0 0 347.69 218.5 Z"/></g><g id="ring"><path class="ringc" d="M152.81 214C152.81 154.91 200.72 107 259.81 107C318.9 107 366.81 154.91 366.81 214C366.81 273.09 318.9 321 259.81 321C200.72 321 152.81 273.09 152.81 214ZM158.81 214C158.81 269.78 204.03 315 259.81 315C315.59 315 360.81 269.78 360.81 214C360.81 158.22 315.59 113 259.81 113C204.03 113 158.81 158.22 158.81 214Z"/><g clip-path="url(#ringclip)"><g id="glint" opacity="0"><rect fill="url(#glintgrad)" x="239.81" y="87" width="40" height="254" transform="rotate(45 259.81 214)"/></g></g></g><path class="word" d="M265.18 408V353.23H284.67V356.7Q286.12 355.57 287.81 354.69Q292.74 352.11 299.01 352.11Q304.61 352.11 309.14 354.74Q311.97 356.38 314.08 358.83Q316.3 356.53 319.22 354.97Q324.54 352.11 331.26 352.11Q337.65 352.11 342.69 354.8Q347.73 357.49 350.58 362.58Q353.44 367.68 353.44 374.74V408H333.95V376.3Q333.95 372.83 331.82 370.87Q329.7 368.91 326.56 368.91Q324.43 368.91 322.7 369.81Q320.96 370.7 320.01 372.33Q319.06 373.95 319.06 376.3V408H299.57V376.3Q299.57 372.83 297.44 370.87Q295.31 368.91 292.18 368.91Q289.94 368.91 288.26 369.81Q286.58 370.7 285.62 372.33Q284.67 373.95 284.67 376.3V408ZM396.22 409.12Q390.96 409.12 386.48 407.22Q384.41 406.34 382.67 405.15V431.18H363.63V353.23H383.12V356.15Q384.7 355.04 386.54 354.18Q390.96 352.11 396.22 352.11Q404.18 352.11 410.22 355.75Q416.27 359.39 419.69 365.89Q423.1 372.38 423.1 380.67Q423.1 388.85 419.69 395.29Q416.27 401.73 410.22 405.42Q404.18 409.12 396.22 409.12ZM220.5 409.12Q212.88 409.12 206.94 405.42Q201.01 401.73 197.65 395.29Q194.29 388.85 194.29 380.67Q194.29 372.38 197.65 365.89Q201.01 359.39 206.94 355.75Q212.88 352.11 220.5 352.11Q225.65 352.11 229.9 353.96Q232.55 355.11 234.61 356.84V353.23H253.76V408H234.61V404.31Q232.55 406.03 229.9 407.22Q225.65 409.12 220.5 409.12ZM120.7 409.57Q115.66 409.57 110.79 408.22Q105.92 406.88 101.72 404.58Q97.52 402.29 94.61 399.26L105.25 388.4Q107.94 391.2 111.69 392.77Q115.44 394.34 119.7 394.34Q122.16 394.34 123.45 393.66Q124.74 392.99 124.74 391.76Q124.74 389.97 122.89 389.02Q121.04 388.06 118.07 387.34Q115.1 386.61 111.86 385.54Q108.61 384.48 105.58 382.69Q102.56 380.9 100.71 377.65Q98.86 374.4 98.86 369.36Q98.86 364.1 101.72 360.12Q104.58 356.14 109.73 353.85Q114.88 351.55 121.82 351.55Q128.88 351.55 135.26 353.96Q141.65 356.37 145.57 361.18L134.82 372.05Q132.13 369.02 128.88 367.85Q125.63 366.67 122.94 366.67Q120.37 366.67 119.25 367.4Q118.13 368.13 118.13 369.36Q118.13 370.82 119.98 371.71Q121.82 372.61 124.79 373.34Q127.76 374.06 130.95 375.18Q134.14 376.3 137.11 378.26Q140.08 380.22 141.93 383.47Q143.78 386.72 143.78 391.87Q143.78 400.05 137.5 404.81Q131.23 409.57 120.7 409.57ZM160.13 408V369.47H148.03V353.23H160.13V330.61H179.62V353.23H191.71V369.47H179.62V408ZM392.53 391.76Q395.78 391.76 398.24 390.3Q400.7 388.85 402.05 386.33Q403.39 383.81 403.39 380.56Q403.39 377.31 402.05 374.85Q400.7 372.38 398.24 370.93Q395.78 369.47 392.64 369.47Q389.62 369.47 387.15 370.87Q384.69 372.27 383.34 374.79Q382 377.31 382 380.56Q382 383.81 383.34 386.33Q384.69 388.85 387.1 390.3Q389.5 391.76 392.53 391.76ZM224.64 391.76Q229.46 391.76 232.42 388.62Q235.39 385.49 235.39 380.56Q235.39 377.31 234.05 374.85Q232.7 372.38 230.3 370.93Q227.89 369.47 224.75 369.47Q221.62 369.47 219.21 370.93Q216.8 372.38 215.4 374.9Q214 377.42 214 380.56Q214 383.81 215.34 386.33Q216.69 388.85 219.15 390.3Q221.62 391.76 224.64 391.76Z"/>
+</g>
+</g>
+</svg>

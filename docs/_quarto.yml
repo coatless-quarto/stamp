@@ -7,7 +7,7 @@ website:
   repo-url: https://github.com/coatless-quarto/stamp/
   repo-actions: [edit, issue]
   sidebar:
-    logo: "TBA"
+    logo: "stamp-animated-logo.svg"
     logo-alt: "A hexagon logo for the stamp extension."
     style: "floating"
     search: true
